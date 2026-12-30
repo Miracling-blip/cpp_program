@@ -13,3 +13,19 @@
 *.tmp
 *.log
 token.txt
+
+# IDE 与工程元数据
+.vs/
+bin/
+obj/
+*.db
+*.suo
+*.ipch
+*.vsidx
+*.slnx
+*.vcxproj*
+*.cbp
+*.depend
+*.layout
+*.save
+CppProperties.json
